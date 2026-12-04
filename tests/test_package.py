@@ -32,6 +32,9 @@ def test_package_allowlist_excludes_private_state_and_has_matching_index(tmp_pat
     with zipfile.ZipFile(archive) as package:
         names = package.namelist()
         assert "StashSystemSync.yml" in names and "vendor/pip.whl" in names
+        assert {'tdarr/bridge.js','tdarr/vr.js','tdarr/media.js','tdarr/NodeSwitcher-StashSystemSync.json','tdarr/README.md','docs/SETTINGS.md'} <= set(names)
+        assert (archive.parent / 'NodeSwitcher-StashSystemSync.json').read_bytes() == package.read('tdarr/NodeSwitcher-StashSystemSync.json')
+        assert 'tdarr/bridge.test.js' not in names and 'tdarr/NodeSwitcher.original.json' not in names
         assert not any(
             name.startswith(("data/", "tests/", ".git/")) or name == ".env" for name in names
         )

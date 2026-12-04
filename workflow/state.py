@@ -221,6 +221,12 @@ class State:
             run["active_seconds"] += max(0, active_seconds)
             self.put("progress", "run", run)
 
+    def defer(self, job, delay=2):
+        self.db.execute(
+            "UPDATE jobs SET due=? WHERE kind=? AND id=? AND rev=?",
+            (self.clock() + delay, job["kind"], job["id"], job["rev"]),
+        )
+
     def fail(self, job, error, max_attempts, retry_after=0, active_seconds=0):
         with self.transaction():
             run = self._progress_run()

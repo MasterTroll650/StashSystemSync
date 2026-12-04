@@ -17,11 +17,17 @@ DEFAULTS = {
     "export_enabled": True,
     "performer_enabled": True,
     "whisparr_enabled": True,
+    "monitor_favorite_performer": False,
+    "monitor_favorite_studio": False,
+    "smartlists_performer": False,
+    "smartlists_studio": False,
     "auto_cleanup_enabled": True,
     "whisparr_path_mappings": "",
     "jellyfin_path_mappings": "",
     "wait_for_organized": False,
     "log_progress_seconds": 15,
+    "tdarr_enabled": False,
+    "tdarr_path_mappings": "",
 }
 
 

@@ -91,8 +91,10 @@ def test_manifest_declares_all_hooks_and_tasks():
         "Scene.Destroy.Post",
         "Performer.Create.Post",
         "Performer.Update.Post",
+        "Studio.Create.Post",
+        "Studio.Update.Post",
     }
-    assert len(manifest["tasks"]) == 8
+    assert len(manifest["tasks"]) == 11
     assert any(t["defaultArgs"].get("mode") == "progress" for t in manifest["tasks"])
     from workflow.settings import SETTING_KEYS
 

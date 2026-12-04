@@ -10,7 +10,7 @@ from workflow.state import State, fingerprint
 def test_all_manifest_fields_have_explicit_defaults():
     schema = yaml.safe_load(Path("StashSystemSync.yml").read_text())["settings"]
     settings = Config().as_settings()
-    assert len(settings) == 44
+    assert len(settings) == 50
     assert set(schema) == set(settings)
     for key, spec in schema.items():
         assert isinstance(

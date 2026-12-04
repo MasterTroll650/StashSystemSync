@@ -3,7 +3,7 @@
 import re
 import sys
 
-VERSION = "0.2.1"
+VERSION = "0.4.1"
 
 
 def overall_message(progress):
@@ -74,6 +74,10 @@ def entity(kind, entity_id, display_name=None):
     name = {
         "scene": "Szene",
         "performer": "Darsteller",
+        "favorite_performer": "Whisparr-Darstellerfavorit",
+        "favorite_studio": "Whisparr-Studiofavorit",
+        "smartlist_performer": "SmartList-Darsteller",
+        "smartlist_studio": "SmartList-Studio",
         "scene_delete": "Szenenloeschung",
         "favorites": "Favoriten",
         "rebuild": "Zuordnungsaufbau",

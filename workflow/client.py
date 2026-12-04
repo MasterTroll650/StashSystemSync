@@ -57,6 +57,56 @@ class Stash:
             {"id": str(studio_id)},
         )["findStudio"]
 
+    def scenes_for_file(self, path):
+        rows = self.gql(
+            "query($path:String!){findScenes(scene_filter:{path:{value:$path,modifier:EQUALS}},filter:{per_page:-1}){scenes{"
+            + SCENE_FIELDS
+            + "}}}",
+            {"path": str(path)},
+        )["findScenes"]["scenes"]
+        return [
+            scene for scene in rows if any(file["path"] == str(path) for file in scene["files"])
+        ]
+
+    def scan_file(self, path):
+        result = self.gql(
+            "mutation($input:ScanMetadataInput!){metadataScan(input:$input)}",
+            {"input": {"paths": [str(path)], "rescan": True}},
+        )["metadataScan"]
+        if not result:
+            raise RuntimeError("Stash did not confirm the targeted scan")
+        return result
+
+    def merge_scene(self, source, destination):
+        value = self.gql(
+            "mutation($input:SceneMergeInput!){sceneMerge(input:$input){id}}",
+            {
+                "input": {
+                    "source": [str(source)],
+                    "destination": str(destination),
+                    "play_history": True,
+                    "o_history": True,
+                }
+            },
+        )
+        if str(value["sceneMerge"]["id"]) != str(destination):
+            raise RuntimeError("Stash did not confirm the original scene ID")
+
+    def set_primary(self, scene_id, file_id):
+        self.gql(
+            "mutation($input:SceneUpdateInput!){sceneUpdate(input:$input){id}}",
+            {"input": {"id": str(scene_id), "primary_file_id": str(file_id)}},
+        )
+
+    def delete_file(self, file_id):
+        if (
+            self.gql("mutation($ids:[ID!]!){deleteFiles(ids:$ids)}", {"ids": [str(file_id)]})[
+                "deleteFiles"
+            ]
+            is not True
+        ):
+            raise RuntimeError("Stash did not confirm original file deletion")
+
     def scenes(self):
         page = 1
         while True:
@@ -99,6 +149,10 @@ class Stash:
         )
         if result.get("moveFiles") is not True:
             raise RuntimeError("Stash did not confirm file move")
+
+    def worker_queued(self):
+        rows = self.gql("query {jobQueue {description}}")["jobQueue"] or []
+        return any("Stash System Sync" in str(row.get("description", "")) for row in rows)
 
     def schedule(self):
         self.gql(

@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import shutil
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -45,11 +46,13 @@ def build(root, output, wheel=None):
             "StashSystemSync.yml",
             "requirements.txt",
             "README.md",
+            "docs/SETTINGS.md",
             "THIRD_PARTY.md",
             "LICENSE",
         )
     }
     files.update(path.relative_to(root) for path in (root / "workflow").rglob("*.py"))
+    files.update(Path(name) for name in ('tdarr/bridge.js','tdarr/vr.js','tdarr/media.js','tdarr/NodeSwitcher-StashSystemSync.json','tdarr/README.md'))
     files.update(path.relative_to(root) for path in (root / "LICENSES").glob("*"))
     output.mkdir(parents=True, exist_ok=True)
     archive = output / "StashSystemSync.zip"
@@ -60,6 +63,7 @@ def build(root, output, wheel=None):
             entry.external_attr = 0o644 << 16
             package.writestr(entry, (root / path).read_bytes())
         package.writestr("vendor/pip.whl", wheel.read_bytes())
+    shutil.copyfile(root / "tdarr/NodeSwitcher-StashSystemSync.json", output / "NodeSwitcher-StashSystemSync.json")
     checksum = hashlib.sha256(archive.read_bytes()).hexdigest()
     index = [
         {

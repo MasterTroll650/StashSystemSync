@@ -36,6 +36,11 @@ Jellyfin credentials are shared across services. Dry run is enabled by default.
 - **Path mappings** — One Stash-root=Jellyfin-root mapping per line. The longest matching root wins. This does not move files.
 - **Ignored video suffixes** — Skip matching video basename suffixes. Separate by lines or commas; $index$ matches a number.
 - **Excluded paths** — Do not export scenes from these paths. One path per line.
+## Jellyfin SmartLists
+
+- **Sync Favorite Performer Playlists** — Maintain P-name SmartLists from favorite performers using the shared Jellyfin connection.
+- **Sync Favorite Studio Playlists** — Maintain S-name SmartLists from favorite studios. Removing a favorite disables its managed list; restoring it re-enables it. Adopted settings are retained. New lists refresh on library changes and daily at 06:00.
+
 ## Performer sync
 
 - **Enabled** — Synchronize performer details and images with existing Jellyfin people.
@@ -51,6 +56,9 @@ Jellyfin credentials are shared across services. Dry run is enabled by default.
 - **StashDB host match** — Match scene references from this StashDB host; default: stashdb.org.
 - **Path mappings** — Optional source=destination mappings, one per line. Otherwise map the library root to the Whisparr root.
 - **Monitor synchronized scenes** — Mark synchronized scenes as monitored in Whisparr.
+- **Monitor Favorite Performer** — Keep existing Whisparr performer monitoring aligned with Stash favorites. Activation always keeps searchOnAdd false; RSS settings are retained.
+- **Monitor Favorite Studio** — Apply the same favorite monitoring rule to studios. These options do not create missing entries or start backlog searches.
+
 ## Folder cleanup
 
 - **Remove emptied source folders** — After moving videos, remove only affected source directories that are empty.
@@ -60,3 +68,8 @@ Jellyfin credentials are shared across services. Dry run is enabled by default.
 - **Include small non-video folders** — Manual cleanup also moves folders with no videos if their total size is below the limit.
 - **Small folder limit (MB)** — Maximum total size for small non-video folders during manual cleanup.
 - **Excluded paths** — Never move these paths during manual cleanup. One path per line.
+
+## Tdarr handover
+
+- **Enabled** — Enable explicit, ticketed Tdarr transfers. Off by default. Requires ffprobe in the Stash container. The original is removed only after the replacement is verified and adopted in the same scene. Global dry run prevents encoding from starting.
+- **Path mappings** — One worker/server source=Stash destination per line, for example `/mnt/media=/downloads/media` and `Z:\media=/downloads/media`. Destinations must be inside Stash media roots. See [Tdarr setup](../tdarr/README.md) for worker credentials and flow installation.

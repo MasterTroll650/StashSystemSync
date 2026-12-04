@@ -21,6 +21,8 @@ SETTING_KEYS = {
     "jellyfin_url": "20_01_jellyfin_url",
     "jellyfin_api_key": "20_02_jellyfin_api_key",
     "jellyfin_username": "20_03_jellyfin_username",
+    "smartlists_performer": "25_01_smartlists_performer",
+    "smartlists_studio": "25_02_smartlists_studio",
     "export_enabled": "30_01_export_enabled",
     "export_DRY_RUN": "30_02_export_DRY_RUN",
     "export_ORGANIZED": "30_03_export_ORGANIZED",
@@ -38,6 +40,8 @@ SETTING_KEYS = {
     "whisparr_STASHDB_ENDPOINT_SUBSTR": "50_04_whisparr_STASHDB_ENDPOINT_SUBSTR",
     "whisparr_path_mappings": "50_05_whisparr_path_mappings",
     "whisparr_MONITORED": "50_06_whisparr_MONITORED",
+    "monitor_favorite_performer": "50_07_monitor_favorite_performer",
+    "monitor_favorite_studio": "50_08_monitor_favorite_studio",
     "auto_cleanup_enabled": "60_01_auto_cleanup_enabled",
     "cleanup_DRY_RUN": "60_02_cleanup_DRY_RUN",
     "cleanup_DELETE_PATH": "60_03_cleanup_DELETE_PATH",
@@ -45,6 +49,8 @@ SETTING_KEYS = {
     "cleanup_INCLUDE_FILE_FOLDERS": "60_05_cleanup_INCLUDE_FILE_FOLDERS",
     "cleanup_SIZE_LIMIT_MB": "60_06_cleanup_SIZE_LIMIT_MB",
     "cleanup_EXCLUDED_PATHS": "60_07_cleanup_EXCLUDED_PATHS",
+    "tdarr_enabled": "70_01_tdarr_enabled",
+    "tdarr_path_mappings": "70_02_tdarr_path_mappings",
 }
 
 CANONICAL_KEYS = {value: key for key, value in SETTING_KEYS.items()}

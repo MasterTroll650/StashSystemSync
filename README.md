@@ -1,5 +1,7 @@
 # Stash System Sync
 
+Local Tdarr handover integration and the adapted flow are documented in [tdarr/README.md](tdarr/README.md). The integration is disabled by default and has not been deployed with this draft.
+
 One coordinated workflow for Stash file organization, Jellyfin and Whisparr.
 Scene updates are coalesced, work is stored in SQLite, and completed stages are
 remembered so repeated hooks do not repeat every operation.
@@ -49,7 +51,7 @@ needed. All Stash→Whisparr and Stash-performer→Jellyfin mappings are in
 ## Settings
 
 Settings labels are English and ordered as General, Rename, Jellyfin connection,
-Jellyfin export, Performer sync, Whisparr bridge and Folder cleanup.
+Jellyfin export, Jellyfin SmartLists, Performer sync, Whisparr bridge, Folder cleanup and Tdarr handover.
 Jellyfin URL, API key and username are entered once. The internal user ID is
 resolved automatically. See [all settings](docs/SETTINGS.md).
 
@@ -73,3 +75,34 @@ Push a matching `v<version>` tag after updating `release.json`, the manifest and
 `workflow/logging.py` to run tests, publish the package and update `index.yml`.
 
 See [THIRD_PARTY.md](THIRD_PARTY.md) for origins and license notices.
+## Whisparr favorite monitoring
+
+Two independent options under Whisparr bridge, both off by default:
+
+- **Monitor Favorite Performer**
+- **Monitor Favorite Studio**
+
+When enabled, Stash create/update events reconcile the corresponding existing Whisparr entity: favorite means monitored, removing the favorite means unmonitored. The current Stash state is read when the queued job runs. These jobs are independent of Jellyfin performer/image synchronization and do not wait for scene Organized updates. Whisparr bridge must also be enabled; global dry run logs planned changes without writing.
+
+Use **Sync favorite performers and studios to Whisparr** once to reconcile existing entries after enabling an option. It includes non-favorites so previously monitored entries can be unmonitored. Disabling an option stops synchronization without undoing previous changes. Whisparr entries without a matching Stash entity are untouched. Matching uses configured StashDB IDs only; missing entries are logged as info, ambiguous identities as warnings. No entries are automatically created and no download searches are started. The entity's `monitored` field follows its Stash favorite status, and `searchOnAdd` is always set to `false`, including when monitoring already matches. This prevents automatic backlog searches when the performer/studio refresh discovers additional scenes. RSS processing and `whisparrMonitorNewItems` are preserved. Individual scene monitoring is handled by the separate existing scene option.
+
+## Jellyfin SmartLists
+
+**Sync Favorite Performer Playlists** and **Sync Favorite Studio Playlists** are independent, off-by-default options. They use the existing shared Jellyfin URL, API key and username; the username is resolved to the target user ID internally. SmartLists requires an elevated Jellyfin API identity. Requests use the existing complete MediaBrowser Authorization header (X-Emby-Token alone is not accepted by the checked Jellyfin server).
+
+Enable the desired options and run **Sync favorite SmartLists to Jellyfin** for the initial adoption. Subsequent performer/studio create and update hooks queue independent SmartList jobs. Neither Jellyfin image synchronization nor the Whisparr bridge needs to be enabled. Global dry run reports planned changes without modifying Jellyfin or saving adoption mappings. No bulk task is started automatically by enabling an option.
+
+- Performer lists use `P-name` with `People Contains name`; studio lists use `S-name` with `Studios Contains name`.
+- Existing playlists are adopted only when their name, selector, creator and target user match. Additional rules in the same expression group are retained. Ambiguous lists, changed selectors and lists already bound to another Stash ID are skipped with a warning.
+- The Stash-ID-to-SmartList-ID mapping is stored in `workflow.sqlite`, scoped to the server, user and entity kind. Renames update the name and managed selector in place. Unrelated settings, sort options, limits, schedules and uploaded images are preserved. Other lists and unresolved old names are untouched.
+- Favorite removal disables the SmartList; restoring the favorite re-enables it. **SmartLists itself removes the visible Jellyfin playlist when disabling**, retaining its SmartList configuration and ID. Re-enabling may create a new underlying Jellyfin playlist ID. Active adopted playlists keep their current IDs. No media is deleted.
+- Before an update, the complete previous configuration is saved in SQLite under `smartlists_backup`. New lists use stable IDs for retry recovery, are private, contain movies, have a 500-item limit, sort newest first and refresh on library changes plus a daily 06:00 schedule.
+- Retries read current list details before changing them. Repeated reconciliation does not create duplicates or rewrite unchanged lists. Disabling a sync option stops managing that group without removing existing lists.
+
+The API contract was checked against [SmartLists v12.2.1.0](https://github.com/jyourstone/jellyfin-smartlists-plugin/blob/v12.2.1.0/Jellyfin.Plugin.SmartLists/Api/Controllers/SmartListController.cs). Local tests and a simulation using read-only live snapshots cover adoption, setting preservation, rename, favorite removal/restoration, conflicts, failures and repeat runs.
+
+## Tdarr handover
+
+See [Tdarr setup and recovery](tdarr/README.md). The matching importable flow is included in the plugin package under `tdarr/NodeSwitcher-StashSystemSync.json` and is also a separate [release download](https://github.com/MasterTroll650/StashSystemSync/releases/latest/download/NodeSwitcher-StashSystemSync.json). Updating the Stash plugin does not automatically change or assign a Tdarr flow.
+
+The handover preserves the original scene ID, metadata and history and removes the original video only after verified adoption. The flow keeps existing encoder/container rules, bypasses the VR ratio check below Full HD and recognizes audio-first video containers. Windows paths are returned in a form Tdarr can translate back to server paths. Existing settings and SQLite state are retained during plugin updates; no scene-wide run is started.

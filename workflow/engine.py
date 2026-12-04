@@ -6,7 +6,9 @@ from .config import boolean
 from .files import Files, atomic_write, lines, nfo
 from .logging import VERSION, Log, entity, overall_message
 from .services import Jellyfin, Performer, Whisparr
+from .smartlists import SmartLists
 from .state import fingerprint
+from .tdarr import Tdarr, TdarrPending
 
 
 class Engine:
@@ -14,6 +16,8 @@ class Engine:
         self.stash, self.config, self.state = stash, config, state
         self.files = Files(stash, config, state, roots)
         self.jellyfin = jellyfin or Jellyfin(config)
+        self.smartlists = SmartLists(self.jellyfin, config, state)
+        self.tdarr = Tdarr(stash, config, state, roots)
         self.whisparr = whisparr or Whisparr(config, state, roots)
         self.performer = performer or Performer(
             stash, config, state, getattr(self.jellyfin, "user_id", None)
@@ -22,6 +26,10 @@ class Engine:
     def entity_label(self, kind, entity_id):
         scope = {
             "performer": "performer_name",
+            "favorite_performer": "performer_name",
+            "favorite_studio": "studio_name",
+            "smartlist_performer": "performer_name",
+            "smartlist_studio": "studio_name",
             "scene": "scene_title",
             "scene_delete": "scene_title",
         }.get(kind)
@@ -40,6 +48,8 @@ class Engine:
         scene = self.stash.find_scene(scene_id)
         if not scene:
             return {"skipped": "scene no longer exists"}
+        if self.tdarr.locked(scene):
+            return {"deferred": "scene reserved for Tdarr handover"}
         self.state.put("scene_title", scene_id, scene.get("title") or "")
         if not scene.get("files"):
             return {"skipped": "scene has no files"}
@@ -156,6 +166,13 @@ class Engine:
                         or not self.whisparr.stash_id(scene)
                     ),
                 )
+        if (
+            self.state.get("tdarr_rescan", scene_id)
+            and self.config.enabled("whisparr")
+            and not self.config.dry("whisparr")
+        ):
+            self.whisparr.rescan(scene_id)
+            self.state.remove("tdarr_rescan", scene_id)
         self.files.clean_old_parents(plan)
         return {"scene_id": str(scene_id), "files": len(scene["files"])}
 
@@ -192,6 +209,37 @@ class Engine:
         return {"performer_id": str(performer_id)}
 
     def process(self, job):
+        if job["kind"] == "tdarr":
+            return self.tdarr.process(job["id"])
+        if job["kind"] in {"smartlist_performer", "smartlist_studio"}:
+            kind = job["kind"].removeprefix("smartlist_")
+            service = self.smartlists
+            if not service.enabled(kind):
+                return {"skipped": "SmartLists synchronization disabled"}
+            field = "findPerformer" if kind == "performer" else "findStudio"
+            result = self.stash.gql(
+                f"query($id:ID!) {{ {field}(id:$id) {{ id name favorite }} }}",
+                {"id": str(job["id"])},
+            )[field]
+            if not result:
+                return {"skipped": kind + " no longer exists"}
+            self.state.put(kind + "_name", job["id"], result.get("name") or "")
+            return service.sync(kind, result)
+        if job["kind"] in {"favorite_performer", "favorite_studio"}:
+            kind = job["kind"].removeprefix("favorite_")
+            if not self.config.enabled("whisparr") or not boolean(
+                self.config.values.get("monitor_favorite_" + kind)
+            ):
+                return {"skipped": "favorite monitoring disabled"}
+            field = "findPerformer" if kind == "performer" else "findStudio"
+            result = self.stash.gql(
+                f"query($id:ID!) {{ {field}(id:$id) {{ id name favorite stash_ids {{ endpoint stash_id }} }} }}",
+                {"id": str(job["id"])},
+            )[field]
+            if not result:
+                return {"skipped": kind + " no longer exists"}
+            self.state.put(kind + "_name", job["id"], result.get("name") or "")
+            return self.whisparr.monitor_favorite(kind, result)
         if job["kind"] == "scene":
             return self.scene(job["id"])
         if job["kind"] == "performer":
@@ -310,6 +358,12 @@ class Engine:
                     if isinstance(result, dict) and result.get("deferred"):
                         deferred += 1
                     log.debug(f"Abgearbeitet: {last_entity}")
+                except TdarrPending:
+                    # Let the queued Stash scan run before the next worker; do not
+                    # spend retries or hold Stash's task queue waiting for itself.
+                    self.state.defer(job)
+                    deferred += 1
+                    break
                 except Exception as exc:
                     last_entity = self.entity_label(job["kind"], job["id"])
                     error = self.config.scrub(exc)

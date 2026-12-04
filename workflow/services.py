@@ -184,6 +184,76 @@ class Whisparr:
             None,
         )
 
+    def favorite_targets(self, kind, entities):
+        monitored = {
+            str(item.get("foreignId", "")).lower()
+            for item in self.request("GET", kind)
+            if item.get("monitored")
+        }
+        host = self.settings.get("STASHDB_ENDPOINT_SUBSTR") or "stashdb.org"
+        return [
+            item
+            for item in entities
+            if item["favorite"]
+            or any(
+                str(ref.get("stash_id", "")).lower() in monitored
+                and host in (ref.get("endpoint") or "")
+                for ref in item.get("stash_ids", [])
+            )
+        ]
+
+    def monitor_favorite(self, kind, person):
+        if kind not in {"performer", "studio"}:
+            raise ValueError("Unsupported favorite kind")
+        if not self.config.enabled("whisparr") or not boolean(
+            self.config.values.get("monitor_favorite_" + kind)
+        ):
+            return {"skipped": "favorite monitoring disabled"}
+        log = Log(self.config)
+        label = f"{kind} {person.get('name')!r} (Stash ID={person['id']})"
+        external = {
+            str(value["stash_id"]).lower()
+            for value in person.get("stash_ids", [])
+            if (self.settings.get("STASHDB_ENDPOINT_SUBSTR") or "stashdb.org")
+            in (value.get("endpoint") or "")
+            and value.get("stash_id")
+        }
+        if not external:
+            log.info(f"Whisparr Favoriten: {label}; keine StashDB-ID; uebersprungen")
+            return {"skipped": "no StashDB ID"}
+        entries = []
+        for external_id in sorted(external):
+            found = self.request("GET", kind, params={"stashId": external_id})
+            if not isinstance(found, list):
+                raise RuntimeError("Invalid Whisparr favorite lookup")
+            entries.extend(found)
+        entries = list({item["id"]: item for item in entries}.values())
+        matches = [item for item in entries if str(item.get("foreignId", "")).lower() in external]
+        if not matches:
+            log.info(f"Whisparr Favoriten: {label}; nicht in Whisparr; uebersprungen")
+            return {"skipped": "Whisparr entry absent"}
+        if len(matches) != 1:
+            log.warning(f"Whisparr Favoriten: {label}; mehrdeutige Zuordnung; keine Aenderung")
+            return {"skipped": "ambiguous Whisparr identity"}
+        item = matches[0]
+        desired = boolean(person.get("favorite"))
+        if item.get("monitored") == desired and item.get("searchOnAdd") is False:
+            return {"unchanged": item["id"]}
+        if self.config.dry("whisparr"):
+            log.info(
+                f"Whisparr Favoriten Testlauf: {label}; Whisparr ID={item['id']}; monitored={desired}; searchOnAdd=False"
+            )
+            return {"planned": item["id"], "monitored": desired}
+        # Favorite monitoring allows RSS grabs, never an automatic backlog search.
+        # Preserve all other fields, including new-item monitoring and RSS behavior.
+        self.request(
+            "PUT", f"{kind}/{item['id']}", json={**item, "monitored": desired, "searchOnAdd": False}
+        )
+        log.info(
+            f"Whisparr Favoriten: {label}; Whisparr ID={item['id']}; monitored={desired}; searchOnAdd=False"
+        )
+        return {"updated": item["id"], "monitored": desired}
+
     def mapped_path(self, directory, root):
         mappings = []
         for line in lines(self.config.values.get("whisparr_path_mappings")):
@@ -272,6 +342,17 @@ class Whisparr:
         self.state.put("whisparr_mapping", str(scene["id"]), movie_id)
         self.state.remove("whisparr_deleted", str(scene["id"]))
         return {"movie_id": movie_id}
+
+    def rescan(self, scene_id):
+        if not self.config.enabled("whisparr"):
+            return {"skipped": "Whisparr disabled"}
+        if self.config.dry("whisparr"):
+            return {"planned_rescan": scene_id}
+        movie_id = self.state.get("whisparr_mapping", scene_id)
+        if movie_id is None:
+            return {"skipped": "no Whisparr mapping"}
+        self.request("POST", "command", json={"name": "RescanMovie", "movieId": movie_id})
+        return {"rescanned": movie_id}
 
     def unmonitor(self, scene_id):
         if self.config.dry("whisparr"):

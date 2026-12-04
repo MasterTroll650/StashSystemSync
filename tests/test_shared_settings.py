@@ -41,10 +41,12 @@ def test_setting_order_and_groups_work_with_stash_alphabetical_sort():
         "General",
         "Rename",
         "Jellyfin connection",
+        "Jellyfin SmartLists",
         "Jellyfin export",
         "Performer sync",
         "Whisparr bridge",
         "Folder cleanup",
+        "Tdarr handover",
     ]
     assert all("description" in spec for spec in schema.values())
     assert not any(key.startswith(("export_JELLYFIN", "performer_jellyfin")) for key in schema)
@@ -70,7 +72,7 @@ def test_old_settings_migrate_without_changing_operating_modes():
     assert config.values["wait_for_organized"] is True
     assert config.sections["performer"]["update_image"] is False
     assert config.values["jellyfin_api_key"] == "secret"
-    assert len(migrated) == 44
+    assert len(migrated) == 50
     assert migrate_settings(migrated) == migrated
 
 

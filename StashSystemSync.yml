@@ -1,7 +1,7 @@
 name: Stash System Sync
 description: Coordinate file organization, Jellyfin exports, performer images, favorites and Whisparr through
   one durable workflow. Dry run is enabled by default.
-version: 0.2.1
+version: 0.4.1
 interface: raw
 exec:
 - python3
@@ -90,6 +90,14 @@ settings:
     displayName: Jellyfin connection | Username
     description: Jellyfin account name. The internal user ID is resolved automatically and reused within each
       worker.
+  25_01_smartlists_performer:
+    displayName: Jellyfin SmartLists | Sync Favorite Performer Playlists
+    description: Create or adopt P-name smart playlists. Keep existing settings and IDs, update names and disable managed lists when favorites are removed. Uses the shared Jellyfin connection. Default off.
+    type: BOOLEAN
+  25_02_smartlists_studio:
+    displayName: Jellyfin SmartLists | Sync Favorite Studio Playlists
+    description: Create or adopt S-name smart playlists. Keep existing settings and IDs, update names and disable managed lists when favorites are removed. Uses the shared Jellyfin connection. Default off.
+    type: BOOLEAN
   30_01_export_enabled:
     displayName: Jellyfin export | Enabled
     type: BOOLEAN
@@ -161,6 +169,14 @@ settings:
     displayName: Whisparr bridge | Monitor synchronized scenes
     description: Mark synchronized scenes as monitored in Whisparr.
     type: BOOLEAN
+  50_07_monitor_favorite_performer:
+    displayName: Whisparr bridge | Monitor Favorite Performer
+    description: Keep existing Whisparr performers monitored while they are Stash favorites, and unmonitor them when the favorite is removed. Matches by StashDB ID. Automatic backlog searches stay off; RSS monitoring is preserved. Default off.
+    type: BOOLEAN
+  50_08_monitor_favorite_studio:
+    displayName: Whisparr bridge | Monitor Favorite Studio
+    description: Keep existing Whisparr studios monitored while they are Stash favorites, and unmonitor them when the favorite is removed. Matches by StashDB ID. Automatic backlog searches stay off; RSS monitoring is preserved. Default off.
+    type: BOOLEAN
   60_01_auto_cleanup_enabled:
     displayName: Folder cleanup | Remove emptied source folders
     type: BOOLEAN
@@ -189,7 +205,26 @@ settings:
     displayName: Folder cleanup | Excluded paths
     description: Never move these paths during manual cleanup. One path per line.
     type: STRING
+  70_01_tdarr_enabled:
+    displayName: Tdarr handover | Enabled
+    description: Accept explicit Tdarr transfers. Preserve the original scene ID and delete only the original file after verified adoption. Default off.
+    type: BOOLEAN
+  70_02_tdarr_path_mappings:
+    displayName: Tdarr handover | Path mappings
+    description: One Tdarr or worker source=Stash destination mapping per line. All resulting paths must be within Stash media roots.
+    type: STRING
 tasks:
+- name: Show Tdarr transfers
+  defaultArgs:
+    mode: tdarr_status
+- name: Sync favorite SmartLists to Jellyfin
+  description: Adopt existing P-/S- playlists and reconcile enabled groups with current Stash favorites. Other lists are untouched.
+  defaultArgs:
+    mode: smartlists
+- name: Sync favorite performers and studios to Whisparr
+  description: Reconcile existing Whisparr monitoring with current Stash favorites for the enabled options.
+  defaultArgs:
+    mode: whisparr_favorites
 - name: Show overall progress
   description: Gespeicherten Gesamtstand mit offenen und fehlgeschlagenen Aufgaben anzeigen.
   defaultArgs:
@@ -222,4 +257,6 @@ hooks:
   - Scene.Destroy.Post
   - Performer.Create.Post
   - Performer.Update.Post
+  - Studio.Create.Post
+  - Studio.Update.Post
 url: https://github.com/MasterTroll650/StashSystemSync

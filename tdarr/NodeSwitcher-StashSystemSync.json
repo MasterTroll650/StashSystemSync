@@ -1,0 +1,1945 @@
+{
+  "_id": "sss-tdarr-handover-local",
+  "name": "Node Switcher - StashSystemSync handover",
+  "description": "Local draft: explicit Stash handover; original retained until adoption. Configure StashSystemSync and Tdarr global credentials first.",
+  "tags": "",
+  "flowPlugins": [
+    {
+      "name": "Aspect Ratio Unknown - Needs review",
+      "sourceRepo": "Community",
+      "pluginName": "requireReview",
+      "version": "1.0.0",
+      "id": "x_7ZCbMfd",
+      "position": {
+        "x": 2568,
+        "y": -936
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Video is VR",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "dq0_S6qp4",
+      "position": {
+        "x": 2808,
+        "y": -960
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Health check failed!",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "ta_T-vPh8",
+      "position": {
+        "x": 4032,
+        "y": 312
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size bigger than original size",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "YzbLIsh1J",
+      "position": {
+        "x": 4032,
+        "y": 108
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size smaller than original size",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "Zb2NzPS5u",
+      "position": {
+        "x": 3876,
+        "y": 108
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size smaller than original size",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "5x-pJLIQb",
+      "position": {
+        "x": 2268,
+        "y": 132
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Health check failed!",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "Et9PUfthp",
+      "position": {
+        "x": 2424,
+        "y": 336
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size bigger than original size",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "lVK9P-UUZ",
+      "position": {
+        "x": 2424,
+        "y": 132
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File ist nicht mp4 oder mkv, transcode zu mp4!",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "yqKUwpvcj",
+      "position": {
+        "x": 3936,
+        "y": -360
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File ist nicht mp4 oder mkv, transcode zu mp4!",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "6X4gOQBWS",
+      "position": {
+        "x": 3336,
+        "y": -360
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File ist nicht mp4 oder mkv, transcode zu mp4!",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "vikyfgFU_",
+      "position": {
+        "x": 2688,
+        "y": -360
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Codec ist nicht hevc ",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "z4gCJ2xH7",
+      "position": {
+        "x": 2148,
+        "y": -588
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Codec ist bereits hevc ",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "sf-Am0Dbk",
+      "position": {
+        "x": 1968,
+        "y": -588
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Resolution > 1080p",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "jTHyBlpKS",
+      "position": {
+        "x": 2352,
+        "y": -756
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Resolution <= 1080p",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "gLllUwmlz",
+      "position": {
+        "x": 2076,
+        "y": -756
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File ist nicht mp4 oder mkv",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "Gi45Sh_Wf",
+      "position": {
+        "x": 2460,
+        "y": -816
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File is mp4 oder mkv",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "L_1ODVnyF",
+      "position": {
+        "x": 2136,
+        "y": -924
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Filetype unknown!",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "8ykOee2em",
+      "position": {
+        "x": 2736,
+        "y": -1116
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File is Video",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "qSK5ZAO6Y",
+      "position": {
+        "x": 2328,
+        "y": -1116
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File Exists",
+      "sourceRepo": "Community",
+      "pluginName": "comment",
+      "version": "1.0.0",
+      "id": "CRh0akgQ0",
+      "position": {
+        "x": 2364,
+        "y": -1272
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File does not exists",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "bLA5Aa4BF",
+      "position": {
+        "x": 2592,
+        "y": -1356
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "AMD_MKV",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "YmMkmWmhV",
+      "position": {
+        "x": 3768,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:AMD_MKV"
+      }
+    },
+    {
+      "name": "Check if File is mkv?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "FL5dSjdNr",
+      "position": {
+        "x": 3756,
+        "y": -384
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mkv"
+      }
+    },
+    {
+      "name": "NVIDIA_MKV",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "20V5ADXUK",
+      "position": {
+        "x": 3156,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:NVIDIA_MKV"
+      }
+    },
+    {
+      "name": "Check if File is mkv?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "wazZQVUbA",
+      "position": {
+        "x": 3144,
+        "y": -384
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mkv"
+      }
+    },
+    {
+      "name": "QSV_MKV",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "fcVUGrCGB",
+      "position": {
+        "x": 2520,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:QSV_MKV"
+      }
+    },
+    {
+      "name": "Check if File is mkv?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "lrGDk46Ph",
+      "position": {
+        "x": 2508,
+        "y": -384
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mkv"
+      }
+    },
+    {
+      "name": "Check if File is mp4 oder mkv?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "HBDhffs5t",
+      "position": {
+        "x": 2352,
+        "y": -912
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mkv,mp4"
+      }
+    },
+    {
+      "name": "Filetype Unknown - Needs review",
+      "sourceRepo": "Community",
+      "pluginName": "requireReview",
+      "version": "1.0.0",
+      "id": "imDYOhxjo",
+      "position": {
+        "x": 2556,
+        "y": -1116
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "AMD_CHANGE",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "NcJLcJI3x",
+      "position": {
+        "x": 3936,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:AMD_MP4"
+      }
+    },
+    {
+      "name": "AMD_MP4",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "SpUo7KwHV",
+      "position": {
+        "x": 3576,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:AMD_MP4"
+      }
+    },
+    {
+      "name": "Check if File is mp4?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "WEv0ln2nA",
+      "position": {
+        "x": 3576,
+        "y": -384
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mp4"
+      }
+    },
+    {
+      "name": "NVIDIA_CHANGE",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "JH4pqfz3K",
+      "position": {
+        "x": 3336,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:NVIDIA_MP4"
+      }
+    },
+    {
+      "name": "NVIDIA_MP4",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "2yhEUkvVs",
+      "position": {
+        "x": 2964,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:NVIDIA_MP4"
+      }
+    },
+    {
+      "name": "Check if File is mp4?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "g-b8235lL",
+      "position": {
+        "x": 2964,
+        "y": -384
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mp4"
+      }
+    },
+    {
+      "name": "Review denied",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "MRiJo2yWg",
+      "position": {
+        "x": 4212,
+        "y": 204
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size Check Failed",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "2w1wTS9EN",
+      "position": {
+        "x": 4212,
+        "y": 48
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size check failed - Needs check",
+      "sourceRepo": "Community",
+      "pluginName": "requireReview",
+      "version": "1.0.0",
+      "id": "GYes-iVU2",
+      "position": {
+        "x": 4032,
+        "y": 192
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Run Health Check",
+      "sourceRepo": "Community",
+      "pluginName": "runHealthCheck",
+      "version": "1.0.0",
+      "id": "QpX0BEuwg",
+      "position": {
+        "x": 3876,
+        "y": 276
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "New Size smaller than original Size?",
+      "sourceRepo": "Community",
+      "pluginName": "compareFileSizeRatio",
+      "version": "2.0.0",
+      "id": "mL2ke0-WL",
+      "position": {
+        "x": 3912,
+        "y": 0
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "lessThan": "100",
+        "greaterThan": "0"
+      }
+    },
+    {
+      "name": "QSV_CHANGE",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "Jsxq-Rkyb",
+      "position": {
+        "x": 2688,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:QSV_MP4"
+      }
+    },
+    {
+      "name": "Review denied",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "3lerckWKI",
+      "position": {
+        "x": 2604,
+        "y": 228
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size check failed - Needs Review",
+      "sourceRepo": "Community",
+      "pluginName": "requireReview",
+      "version": "1.0.0",
+      "id": "5tFwoqkEz",
+      "position": {
+        "x": 2424,
+        "y": 216
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Transcode Failed",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "4oHG4jySH",
+      "position": {
+        "x": 2172,
+        "y": -204
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File Type check failed",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "XtlQBCOsc",
+      "position": {
+        "x": 2592,
+        "y": -1272
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "File is not a video",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "eGbCp72IB",
+      "position": {
+        "x": 2592,
+        "y": -1200
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "No Node Name Match!",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "cYVHK0sf_",
+      "position": {
+        "x": 3792,
+        "y": -468
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Node == Local?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFlowVariable",
+      "version": "1.0.0",
+      "id": "fh__tMH-w",
+      "position": {
+        "x": 2352,
+        "y": -468
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "variable": "{{{args.configVars.config.nodeName}}}",
+        "value": "Local"
+      }
+    },
+    {
+      "name": "Node == Amd?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFlowVariable",
+      "version": "1.0.0",
+      "id": "YB2tHZpDa",
+      "position": {
+        "x": 3600,
+        "y": -468
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "variable": "{{{args.configVars.config.nodeName}}}",
+        "value": "0x539_Amd"
+      }
+    },
+    {
+      "name": "Node == Nvidia?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFlowVariable",
+      "version": "1.0.0",
+      "id": "spFnMAnaG",
+      "position": {
+        "x": 2988,
+        "y": -468
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "variable": "{{{args.configVars.config.nodeName}}}",
+        "value": "0x539_Nvidia"
+      }
+    },
+    {
+      "name": "Codec Check Failed",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "KjOdH5ucV",
+      "position": {
+        "x": 2256,
+        "y": -660
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Input File",
+      "sourceRepo": "Community",
+      "pluginName": "inputFile",
+      "version": "1.0.0",
+      "id": "lF8BA32jd",
+      "position": {
+        "x": 2364,
+        "y": -1428
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Size Check Failed",
+      "sourceRepo": "Community",
+      "pluginName": "failFlow",
+      "version": "1.0.0",
+      "id": "iBvdXV63X",
+      "position": {
+        "x": 2604,
+        "y": 96
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "New Size smaller than original Size?",
+      "sourceRepo": "Community",
+      "pluginName": "compareFileSizeRatio",
+      "version": "2.0.0",
+      "id": "UOY1CZ7Al",
+      "position": {
+        "x": 2304,
+        "y": 48
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "lessThan": "100",
+        "greaterThan": "0"
+      }
+    },
+    {
+      "name": "Codec is hevc?",
+      "sourceRepo": "Community",
+      "pluginName": "checkVideoCodec",
+      "version": "1.0.0",
+      "id": "lbxnbqZH_",
+      "position": {
+        "x": 2076,
+        "y": -660
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Run Health Check",
+      "sourceRepo": "Community",
+      "pluginName": "runHealthCheck",
+      "version": "1.0.0",
+      "id": "jVt98XJTx",
+      "position": {
+        "x": 2268,
+        "y": 300
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Detect video from all streams",
+      "sourceRepo": "Community",
+      "pluginName": "customFunction",
+      "version": "1.0.0",
+      "id": "R3xrmab_7",
+      "position": {
+        "x": 2364,
+        "y": -1200
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "code": "\"use strict\";\n\n// The first stream can be audio (for example in older WMV containers).\nmodule.exports = async (args) => {\n  const streams = args.inputFileObj.ffProbeData?.streams || [];\n  const videoIndex = streams.findIndex(stream => stream.codec_type === \"video\" && !Number(stream.disposition?.attached_pic));\n  const hasAudio = streams.some(stream => stream.codec_type === \"audio\");\n  const medium = videoIndex >= 0 ? \"video\" : hasAudio ? \"audio\" : \"other\";\n  const outputFileObj = {...args.inputFileObj, fileMedium: medium};\n  if (videoIndex >= 0) {\n    outputFileObj.videoStreamIndex = videoIndex;\n    outputFileObj.video_codec_name = streams[videoIndex].codec_name;\n  }\n  args.jobLog?.(`Media filter: ${medium}; video stream index=${videoIndex}`);\n  return {outputFileObj, outputNumber: videoIndex >= 0 ? 1 : hasAudio ? 2 : 3, variables: args.variables};\n};\n"
+      }
+    },
+    {
+      "name": "Check if File is mp4?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "id": "4LI5JxiBT",
+      "position": {
+        "x": 2328,
+        "y": -384
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "extensions": "mp4"
+      }
+    },
+    {
+      "name": "QSV_MP4",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "id": "yRb_FbBON",
+      "position": {
+        "x": 2328,
+        "y": -276
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "pluginSourceId": "Local:QSV_MP4"
+      }
+    },
+    {
+      "name": "Check Video Resolution?",
+      "sourceRepo": "Community",
+      "pluginName": "checkVideoResolution",
+      "version": "1.0.0",
+      "id": "INk6EoviB",
+      "position": {
+        "x": 2136,
+        "y": -840
+      },
+      "fpEnabled": true
+    },
+    {
+      "name": "Check if File Exists?",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExists",
+      "version": "1.0.0",
+      "id": "RhBTCouNS",
+      "position": {
+        "x": 2364,
+        "y": -1356
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "fileToCheck": "${fileName}.${container}"
+      }
+    },
+    {
+      "name": "Detect VR candidates (Full HD+)",
+      "sourceRepo": "Community",
+      "pluginName": "customFunction",
+      "version": "1.0.0",
+      "id": "EOlF13iRJ",
+      "position": {
+        "x": 2556,
+        "y": -1032
+      },
+      "fpEnabled": true,
+      "inputsDB": {
+        "code": "\"use strict\";\n\n// A deliberately conservative queue filter, not proof of VR projection.\nmodule.exports = async (args) => {\n  const video = args.inputFileObj.ffProbeData?.streams?.find(stream => stream.codec_type === \"video\");\n  const width = Number(video?.width);\n  const height = Number(video?.height);\n  let outputNumber = 1;\n  let reason = \"regular video\";\n  if (!Number.isFinite(width) || !Number.isFinite(height) || width <= 0 || height <= 0) {\n    outputNumber = 3;\n    reason = \"missing video dimensions; review required\";\n  } else if (Math.max(width, height) < 1920 || Math.min(width, height) < 1080) {\n    reason = \"below Full HD; VR ratio check skipped\";\n  } else if (Math.abs(width / height - 2) / 2 <= 0.02) {\n    outputNumber = 2;\n    reason = \"Full HD+ 2:1 VR candidate\";\n  }\n  args.jobLog?.(`VR filter: ${width}x${height}; ${reason}; output=${outputNumber}`);\n  return {outputFileObj: args.inputFileObj, outputNumber, variables: args.variables};\n};\n"
+      }
+    },
+    {
+      "id": "sss-guard",
+      "name": "Skip owned Tdarr staging files",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2644,
+        "y": -1428
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'guard');\n"
+      }
+    },
+    {
+      "id": "sss-prepare",
+      "name": "Reserve Stash scene before encoding",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2072,
+        "y": -468
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'prepare');\n"
+      }
+    },
+    {
+      "id": "sss-publish",
+      "name": "Adopt in Stash, then remove original",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 3876,
+        "y": 588
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'publish');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-ta_T-vPh8",
+      "name": "Release uncommitted reservation: Health check failed!",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 3752,
+        "y": 312
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-Et9PUfthp",
+      "name": "Release uncommitted reservation: Health check failed!",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2144,
+        "y": 336
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-bLA5Aa4BF",
+      "name": "Release uncommitted reservation: File does not exists",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2312,
+        "y": -1356
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-MRiJo2yWg",
+      "name": "Release uncommitted reservation: Review denied",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 3932,
+        "y": 204
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-2w1wTS9EN",
+      "name": "Release uncommitted reservation: Size Check Failed",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 3932,
+        "y": 48
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-3lerckWKI",
+      "name": "Release uncommitted reservation: Review denied",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2324,
+        "y": 228
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-4oHG4jySH",
+      "name": "Release uncommitted reservation: Transcode Failed",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 1892,
+        "y": -204
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-XtlQBCOsc",
+      "name": "Release uncommitted reservation: File Type check failed",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2312,
+        "y": -1272
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-eGbCp72IB",
+      "name": "Release uncommitted reservation: File is not a video",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2312,
+        "y": -1200
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-cYVHK0sf_",
+      "name": "Release uncommitted reservation: No Node Name Match!",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 3512,
+        "y": -468
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-KjOdH5ucV",
+      "name": "Release uncommitted reservation: Codec Check Failed",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 1976,
+        "y": -660
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    },
+    {
+      "id": "sss-cancel-iBvdXV63X",
+      "name": "Release uncommitted reservation: Size Check Failed",
+      "pluginName": "customFunction",
+      "sourceRepo": "Community",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "position": {
+        "x": 2324,
+        "y": 96
+      },
+      "inputsDB": {
+        "code": "'use strict';\n\nconst fs = require('node:fs');\nconst fsp = fs.promises;\nconst path = require('node:path');\nconst crypto = require('node:crypto');\nconst http = require('node:http');\nconst https = require('node:https');\n\nfunction pathTools(value) {\n  return /^[A-Za-z]:[\\\\/]|^\\\\\\\\/.test(value) ? path.win32 : path.posix;\n}\n\nfunction request(args, payload) {\n  const settings = args.userVariables?.global || {};\n  if (!settings.stashGraphqlUrl || !settings.stashApiKey) throw new Error('Configure Tdarr global variables stashGraphqlUrl and stashApiKey.');\n  const url = new URL(settings.stashGraphqlUrl);\n  if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid Stash URL protocol');\n  const data = JSON.stringify({query: 'mutation($args:Map!){runPluginOperation(plugin_id:\"StashSystemSync\",args:$args)}', variables: {args: payload}});\n  return new Promise((resolve, reject) => {\n    const req = (url.protocol === 'https:' ? https : http).request(url, {\n      method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(data), ApiKey: settings.stashApiKey}, timeout: 90000\n    }, response => {\n      let body = '';\n      response.on('data', chunk => { body += chunk; });\n      response.on('end', () => {\n        try {\n          if (response.statusCode !== 200) throw new Error('Stash HTTP ' + response.statusCode);\n          const result = JSON.parse(body);\n          const output = result.data?.runPluginOperation;\n          if (result.errors || !output || output.error) throw new Error('Stash handover rejected; inspect Stash task logs.');\n          resolve(output);\n        } catch (error) { reject(error); }\n      });\n    });\n    req.on('timeout', () => req.destroy(new Error('Stash handover request timed out')));\n    req.on('error', () => reject(new Error('Stash handover connection failed')));\n    req.end(data);\n  });\n}\n\nasync function hash(file) {\n  const digest = crypto.createHash('sha256');\n  for await (const chunk of fs.createReadStream(file)) digest.update(chunk);\n  return digest.digest('hex');\n}\n\nasync function run(args, action) {\n  const variables = args.variables || {};\n  variables.user = variables.user || {};\n  const output = (file, number = 1) => {\n    // Tdarr matches translated roots against forward-slash paths. Windows accepts\n    // these too; win32.join otherwise leaves a node-only path in the server DB.\n    const normalized = pathTools(file) === path.win32 ? file.replace(/\\\\/g, '/') : file;\n    return {outputFileObj: {...args.inputFileObj, _id: normalized, file: normalized}, outputNumber: number, variables};\n  };\n  if (action === 'guard') {\n    const file = args.inputFileObj._id;\n    return output(file, /\\.__sss_tdarr_[a-f0-9]{32}\\./i.test(pathTools(file).basename(file)) ? 2 : 1);\n  }\n  if (action === 'prepare') {\n    const original = args.originalLibraryFile._id;\n    const stat = await fsp.stat(original);\n    const key = crypto.createHash('sha256').update(JSON.stringify([original, stat.size, stat.mtimeMs])).digest('hex');\n    let receipt;\n    const deadline = Date.now()+5*60*1000;\n    do {\n      receipt = await request(args, {mode: 'tdarr_prepare', original_path: original, job_key: key});\n      if(receipt.busy) {\n        if(Date.now()>deadline)throw new Error('Stash organizer remained busy; encoding not started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n      }\n    } while(receipt.busy);\n    if (receipt.dry_run || !receipt.token || receipt.phase==='cancelled') throw new Error('Stash did not reserve the source for transcoding.');\n    variables.user.sssTdarr = {token: receipt.token, original};\n    if(receipt.phase!=='prepared') {\n      const completionDeadline=Date.now()+30*60*1000;\n      while(receipt.phase!=='done') {\n        if(receipt.failed || Date.now()>completionDeadline)throw new Error('Existing Stash transfer needs review; no second encode started.');\n        await new Promise(resolve=>setTimeout(resolve,2000));\n        receipt=await request(args,{mode:'tdarr_status',token:receipt.token});\n      }\n    }\n    if (receipt.phase === 'done') {\n      const tools=pathTools(original);\n      const final=tools.join(tools.dirname(original),pathTools(receipt.final_path).basename(receipt.final_path));\n      await fsp.access(final);\n      await request(args,{mode:'tdarr_ack',token:receipt.token});\n      return output(final, 2);\n    }\n    return output(args.inputFileObj._id);\n  }\n  const receipt = variables.user.sssTdarr;\n  if (action === 'cancel') {\n    if (receipt?.token) {\n      try {\n        const status = await request(args, {mode:'tdarr_status',token:receipt.token});\n        if (status.phase === 'prepared') await request(args, {mode:'tdarr_cancel',token:receipt.token});\n      } catch (_) { args.jobLog?.('Tdarr reservation retained for review; inspect Stash transfer status.'); }\n    }\n    return output(args.inputFileObj._id);\n  }\n  if (action !== 'publish' || !receipt?.token) throw new Error('Missing Stash transfer reservation');\n  const current = args.inputFileObj._id;\n  const original = receipt.original;\n  const paths = pathTools(original);\n  const extension = pathTools(current).extname(current).toLowerCase();\n  if (!['.mp4','.mkv'].includes(extension) || paths.resolve(original) === paths.resolve(current)) throw new Error('A separate valid transcoded working file is required.');\n  const parsed = paths.parse(original);\n  const staging = paths.join(parsed.dir, parsed.name + '.__sss_tdarr_' + receipt.token + extension);\n  const final = paths.join(parsed.dir, parsed.name + extension);\n  const previous = await request(args, {mode:'tdarr_status',token:receipt.token});\n  if (previous.phase === 'done') {\n    await fsp.access(final);\n    await request(args,{mode:'tdarr_ack',token:receipt.token});\n    return output(final);\n  }\n  const stat = await fsp.stat(current);\n  if (!stat.isFile() || !stat.size) throw new Error('Empty transcoded file');\n  // Keep the original and the Tdarr working file. Only publish an exclusive copy.\n  // The .partial file cannot be scanned as a video while it is being copied.\n  let present = false;\n  try { await fsp.access(staging); present = true; } catch (_) { /* not published yet */ }\n  if (present) {\n    if ((await fsp.stat(staging)).size !== stat.size || await hash(staging) !== await hash(current)) throw new Error('Staging collision; nothing overwritten');\n  } else {\n    const partial = staging + '.partial';\n    await fsp.copyFile(current, partial, fs.constants.COPYFILE_EXCL);\n    const handle = await fsp.open(partial, 'r+');\n    try { await handle.sync(); } finally { await handle.close(); }\n    try { await fsp.access(staging); throw new Error('Staging collision; original retained'); } catch (error) { if (error.code !== 'ENOENT') throw error; }\n    await fsp.rename(partial, staging);\n  }\n  let status = await request(args, {mode:'tdarr_complete', token:receipt.token, output_path:staging, health_ok:true});\n  const deadline = Date.now() + 30 * 60 * 1000;\n  while (status.phase !== 'done') {\n    if (status.failed || status.phase === 'cancelled' || Date.now() > deadline) throw new Error('Stash handover needs review; files and ticket retained.');\n    await new Promise(resolve => setTimeout(resolve, 2000));\n    status = await request(args, {mode:'tdarr_status',token:receipt.token});\n  }\n  // Server paths and worker paths may differ. Return the worker's final path.\n  await fsp.access(final);\n  await request(args,{mode:'tdarr_ack',token:receipt.token});\n  args.jobLog?.('Stash handover completed; original scene ID=' + status.scene_id);\n  return output(final);\n}\n\nmodule.exports = {run, pathTools};\n\nmodule.exports = async (args) => run(args, 'cancel');\n"
+      }
+    }
+  ],
+  "flowEdges": [
+    {
+      "source": "lbxnbqZH_",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-KjOdH5ucV",
+      "targetHandle": null,
+      "id": "SzSdJbW2U"
+    },
+    {
+      "source": "spFnMAnaG",
+      "sourceHandle": "2",
+      "target": "YB2tHZpDa",
+      "targetHandle": null,
+      "id": "MaCOXyQJY"
+    },
+    {
+      "source": "R3xrmab_7",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-XtlQBCOsc",
+      "targetHandle": null,
+      "id": "IL0UWvJXN"
+    },
+    {
+      "source": "R3xrmab_7",
+      "sourceHandle": "2",
+      "target": "sss-cancel-eGbCp72IB",
+      "targetHandle": null,
+      "id": "hzQBqGO_w"
+    },
+    {
+      "source": "UOY1CZ7Al",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-iBvdXV63X",
+      "targetHandle": null,
+      "id": "yl4cKj27J"
+    },
+    {
+      "source": "5tFwoqkEz",
+      "sourceHandle": "1",
+      "target": "jVt98XJTx",
+      "targetHandle": null,
+      "id": "A_taKiM26"
+    },
+    {
+      "source": "5tFwoqkEz",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-3lerckWKI",
+      "targetHandle": null,
+      "id": "TbbIt9KEu"
+    },
+    {
+      "source": "fh__tMH-w",
+      "sourceHandle": "2",
+      "target": "spFnMAnaG",
+      "targetHandle": null,
+      "id": "JSrb83UCt"
+    },
+    {
+      "source": "YB2tHZpDa",
+      "sourceHandle": "2",
+      "target": "sss-cancel-cYVHK0sf_",
+      "targetHandle": null,
+      "id": "htXwrc3L3"
+    },
+    {
+      "source": "fh__tMH-w",
+      "sourceHandle": "1",
+      "target": "4LI5JxiBT",
+      "targetHandle": null,
+      "id": "Qzuld_dx0"
+    },
+    {
+      "source": "4LI5JxiBT",
+      "sourceHandle": "1",
+      "target": "yRb_FbBON",
+      "targetHandle": null,
+      "id": "0yHj9A4Cl"
+    },
+    {
+      "source": "yRb_FbBON",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "tkDh4kqpj"
+    },
+    {
+      "source": "yRb_FbBON",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "yMveYAB4f"
+    },
+    {
+      "source": "yRb_FbBON",
+      "sourceHandle": "1",
+      "target": "UOY1CZ7Al",
+      "targetHandle": null,
+      "id": "hOYyH5dgl"
+    },
+    {
+      "source": "Jsxq-Rkyb",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "ieHRXY-rH"
+    },
+    {
+      "source": "Jsxq-Rkyb",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "eO6z2FBPZ"
+    },
+    {
+      "source": "Jsxq-Rkyb",
+      "sourceHandle": "1",
+      "target": "mL2ke0-WL",
+      "targetHandle": null,
+      "id": "Q8OYZJ-uU"
+    },
+    {
+      "source": "mL2ke0-WL",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-2w1wTS9EN",
+      "targetHandle": null,
+      "id": "b9j_DRAKn"
+    },
+    {
+      "source": "GYes-iVU2",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-MRiJo2yWg",
+      "targetHandle": null,
+      "id": "9vskrjFc7"
+    },
+    {
+      "source": "GYes-iVU2",
+      "sourceHandle": "1",
+      "target": "QpX0BEuwg",
+      "targetHandle": null,
+      "id": "pXunSKlZv"
+    },
+    {
+      "source": "spFnMAnaG",
+      "sourceHandle": "1",
+      "target": "g-b8235lL",
+      "targetHandle": null,
+      "id": "PUoaqRC_t"
+    },
+    {
+      "source": "g-b8235lL",
+      "sourceHandle": "1",
+      "target": "2yhEUkvVs",
+      "targetHandle": null,
+      "id": "gUCnYmlNN"
+    },
+    {
+      "source": "2yhEUkvVs",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "Whp432HZY"
+    },
+    {
+      "source": "JH4pqfz3K",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "jE2N0URot"
+    },
+    {
+      "source": "SpUo7KwHV",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "qpTGMbVhU"
+    },
+    {
+      "source": "NcJLcJI3x",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "yCp7Gr_Iz"
+    },
+    {
+      "source": "YB2tHZpDa",
+      "sourceHandle": "1",
+      "target": "WEv0ln2nA",
+      "targetHandle": null,
+      "id": "rQFZbLStx"
+    },
+    {
+      "source": "WEv0ln2nA",
+      "sourceHandle": "1",
+      "target": "SpUo7KwHV",
+      "targetHandle": null,
+      "id": "sdinGE0xk"
+    },
+    {
+      "source": "JH4pqfz3K",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "zuXbpNovc"
+    },
+    {
+      "source": "2yhEUkvVs",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "IuW2vlcOm"
+    },
+    {
+      "source": "SpUo7KwHV",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "nePIbeTUf"
+    },
+    {
+      "source": "NcJLcJI3x",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "ytOd9_-ap"
+    },
+    {
+      "source": "2yhEUkvVs",
+      "sourceHandle": "1",
+      "target": "UOY1CZ7Al",
+      "targetHandle": null,
+      "id": "L8vrK597M"
+    },
+    {
+      "source": "JH4pqfz3K",
+      "sourceHandle": "1",
+      "target": "mL2ke0-WL",
+      "targetHandle": null,
+      "id": "8I4wdcOKV"
+    },
+    {
+      "source": "SpUo7KwHV",
+      "sourceHandle": "1",
+      "target": "UOY1CZ7Al",
+      "targetHandle": null,
+      "id": "5Mh4NvDNB"
+    },
+    {
+      "source": "NcJLcJI3x",
+      "sourceHandle": "1",
+      "target": "mL2ke0-WL",
+      "targetHandle": null,
+      "id": "qIQvhxqdE"
+    },
+    {
+      "source": "4LI5JxiBT",
+      "sourceHandle": "2",
+      "target": "lrGDk46Ph",
+      "targetHandle": null,
+      "id": "C0oYC8N8s"
+    },
+    {
+      "source": "lrGDk46Ph",
+      "sourceHandle": "1",
+      "target": "fcVUGrCGB",
+      "targetHandle": null,
+      "id": "eSiZgF3jn"
+    },
+    {
+      "source": "fcVUGrCGB",
+      "sourceHandle": "1",
+      "target": "UOY1CZ7Al",
+      "targetHandle": null,
+      "id": "qLWKormkM"
+    },
+    {
+      "source": "fcVUGrCGB",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "lThLixxW4"
+    },
+    {
+      "source": "g-b8235lL",
+      "sourceHandle": "2",
+      "target": "wazZQVUbA",
+      "targetHandle": null,
+      "id": "vGPNa9uOr"
+    },
+    {
+      "source": "wazZQVUbA",
+      "sourceHandle": "1",
+      "target": "20V5ADXUK",
+      "targetHandle": null,
+      "id": "QMOh454GW"
+    },
+    {
+      "source": "20V5ADXUK",
+      "sourceHandle": "1",
+      "target": "UOY1CZ7Al",
+      "targetHandle": null,
+      "id": "ky9IUaZGa"
+    },
+    {
+      "source": "20V5ADXUK",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "yGJbpsqaN"
+    },
+    {
+      "source": "WEv0ln2nA",
+      "sourceHandle": "2",
+      "target": "FL5dSjdNr",
+      "targetHandle": null,
+      "id": "UO3wAoMzC"
+    },
+    {
+      "source": "FL5dSjdNr",
+      "sourceHandle": "1",
+      "target": "YmMkmWmhV",
+      "targetHandle": null,
+      "id": "un3uDMobT"
+    },
+    {
+      "source": "YmMkmWmhV",
+      "sourceHandle": "1",
+      "target": "UOY1CZ7Al",
+      "targetHandle": null,
+      "id": "_LgNlObUr"
+    },
+    {
+      "source": "YmMkmWmhV",
+      "sourceHandle": "2",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "BbMJM_TRf"
+    },
+    {
+      "source": "RhBTCouNS",
+      "sourceHandle": "1",
+      "target": "CRh0akgQ0",
+      "targetHandle": null,
+      "id": "e6oiPPxhE"
+    },
+    {
+      "source": "R3xrmab_7",
+      "sourceHandle": "1",
+      "target": "qSK5ZAO6Y",
+      "targetHandle": null,
+      "id": "6k-e8zds_"
+    },
+    {
+      "source": "R3xrmab_7",
+      "sourceHandle": "3",
+      "target": "8ykOee2em",
+      "targetHandle": null,
+      "id": "i4N_IW2lG"
+    },
+    {
+      "source": "8ykOee2em",
+      "sourceHandle": "1",
+      "target": "imDYOhxjo",
+      "targetHandle": null,
+      "id": "oVu2uhnw5"
+    },
+    {
+      "source": "RhBTCouNS",
+      "sourceHandle": "2",
+      "target": "sss-cancel-bLA5Aa4BF",
+      "targetHandle": null,
+      "id": "Ey97JV3XN"
+    },
+    {
+      "source": "HBDhffs5t",
+      "sourceHandle": "1",
+      "target": "L_1ODVnyF",
+      "targetHandle": null,
+      "id": "XtBFiIFou"
+    },
+    {
+      "source": "L_1ODVnyF",
+      "sourceHandle": "1",
+      "target": "INk6EoviB",
+      "targetHandle": null,
+      "id": "_Yv1ON04Z"
+    },
+    {
+      "source": "HBDhffs5t",
+      "sourceHandle": "2",
+      "target": "Gi45Sh_Wf",
+      "targetHandle": null,
+      "id": "VJQTobtgJ"
+    },
+    {
+      "source": "CRh0akgQ0",
+      "sourceHandle": "1",
+      "target": "R3xrmab_7",
+      "targetHandle": null,
+      "id": "I8MErnDjD"
+    },
+    {
+      "source": "gLllUwmlz",
+      "sourceHandle": "1",
+      "target": "lbxnbqZH_",
+      "targetHandle": null,
+      "id": "CsrUcDsWS"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "1",
+      "target": "gLllUwmlz",
+      "targetHandle": null,
+      "id": "Sk7Oxi9v1"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "2",
+      "target": "gLllUwmlz",
+      "targetHandle": null,
+      "id": "lZK4C70WN"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "3",
+      "target": "gLllUwmlz",
+      "targetHandle": null,
+      "id": "WWNkmgufJ"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "4",
+      "target": "gLllUwmlz",
+      "targetHandle": null,
+      "id": "gifpaEv08"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "9",
+      "target": "jTHyBlpKS",
+      "targetHandle": null,
+      "id": "B5k_DNvMv"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "8",
+      "target": "jTHyBlpKS",
+      "targetHandle": null,
+      "id": "ZqhqNh12N"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "7",
+      "target": "jTHyBlpKS",
+      "targetHandle": null,
+      "id": "LceSGdnK2"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "6",
+      "target": "jTHyBlpKS",
+      "targetHandle": null,
+      "id": "1sgsn-Ooo"
+    },
+    {
+      "source": "INk6EoviB",
+      "sourceHandle": "5",
+      "target": "jTHyBlpKS",
+      "targetHandle": null,
+      "id": "ZR1SC0geD"
+    },
+    {
+      "source": "lbxnbqZH_",
+      "sourceHandle": "1",
+      "target": "sf-Am0Dbk",
+      "targetHandle": null,
+      "id": "jKC-3h-U3"
+    },
+    {
+      "source": "lbxnbqZH_",
+      "sourceHandle": "2",
+      "target": "z4gCJ2xH7",
+      "targetHandle": null,
+      "id": "YdaKreNt4"
+    },
+    {
+      "source": "lrGDk46Ph",
+      "sourceHandle": "2",
+      "target": "vikyfgFU_",
+      "targetHandle": null,
+      "id": "WL75oEXrQ"
+    },
+    {
+      "source": "vikyfgFU_",
+      "sourceHandle": "1",
+      "target": "Jsxq-Rkyb",
+      "targetHandle": null,
+      "id": "DLzPLJYTf"
+    },
+    {
+      "source": "wazZQVUbA",
+      "sourceHandle": "2",
+      "target": "6X4gOQBWS",
+      "targetHandle": null,
+      "id": "vy3My2vDv"
+    },
+    {
+      "source": "6X4gOQBWS",
+      "sourceHandle": "1",
+      "target": "JH4pqfz3K",
+      "targetHandle": null,
+      "id": "3mFZviJGe"
+    },
+    {
+      "source": "FL5dSjdNr",
+      "sourceHandle": "2",
+      "target": "yqKUwpvcj",
+      "targetHandle": null,
+      "id": "T2husY3BY"
+    },
+    {
+      "source": "yqKUwpvcj",
+      "sourceHandle": "1",
+      "target": "NcJLcJI3x",
+      "targetHandle": null,
+      "id": "xXFNVf6jN"
+    },
+    {
+      "source": "lF8BA32jd",
+      "sourceHandle": "1",
+      "target": "sss-guard",
+      "targetHandle": null,
+      "id": "PXYl1TxlS"
+    },
+    {
+      "source": "UOY1CZ7Al",
+      "sourceHandle": "2",
+      "target": "lVK9P-UUZ",
+      "targetHandle": null,
+      "id": "1Yxbg1A0P"
+    },
+    {
+      "source": "UOY1CZ7Al",
+      "sourceHandle": "3",
+      "target": "lVK9P-UUZ",
+      "targetHandle": null,
+      "id": "66bDhxCfN"
+    },
+    {
+      "source": "lVK9P-UUZ",
+      "sourceHandle": "1",
+      "target": "5tFwoqkEz",
+      "targetHandle": null,
+      "id": "xBNVj0zAh"
+    },
+    {
+      "source": "jVt98XJTx",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-Et9PUfthp",
+      "targetHandle": null,
+      "id": "X_iSjmliF"
+    },
+    {
+      "source": "UOY1CZ7Al",
+      "sourceHandle": "1",
+      "target": "5x-pJLIQb",
+      "targetHandle": null,
+      "id": "q_X3LrMfj"
+    },
+    {
+      "source": "5x-pJLIQb",
+      "sourceHandle": "1",
+      "target": "jVt98XJTx",
+      "targetHandle": null,
+      "id": "CQqUyJBuB"
+    },
+    {
+      "source": "Zb2NzPS5u",
+      "sourceHandle": "1",
+      "target": "QpX0BEuwg",
+      "targetHandle": null,
+      "id": "rkxA9WyBZ"
+    },
+    {
+      "source": "mL2ke0-WL",
+      "sourceHandle": "1",
+      "target": "Zb2NzPS5u",
+      "targetHandle": null,
+      "id": "FNOgDPv8X"
+    },
+    {
+      "source": "mL2ke0-WL",
+      "sourceHandle": "3",
+      "target": "YzbLIsh1J",
+      "targetHandle": null,
+      "id": "DS_kY1GjR"
+    },
+    {
+      "source": "mL2ke0-WL",
+      "sourceHandle": "2",
+      "target": "YzbLIsh1J",
+      "targetHandle": null,
+      "id": "1HUidx92K"
+    },
+    {
+      "source": "YzbLIsh1J",
+      "sourceHandle": "1",
+      "target": "GYes-iVU2",
+      "targetHandle": null,
+      "id": "JnusW4a_s"
+    },
+    {
+      "source": "QpX0BEuwg",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-ta_T-vPh8",
+      "targetHandle": null,
+      "id": "OMp0KbBA7"
+    },
+    {
+      "source": "Gi45Sh_Wf",
+      "sourceHandle": "1",
+      "target": "sss-prepare",
+      "targetHandle": null,
+      "id": "6cQyV3c1y"
+    },
+    {
+      "source": "z4gCJ2xH7",
+      "sourceHandle": "1",
+      "target": "sss-prepare",
+      "targetHandle": null,
+      "id": "CMVSSDtTf"
+    },
+    {
+      "source": "qSK5ZAO6Y",
+      "sourceHandle": "1",
+      "target": "EOlF13iRJ",
+      "targetHandle": null,
+      "id": "JNr_8C--s"
+    },
+    {
+      "source": "imDYOhxjo",
+      "sourceHandle": "1",
+      "target": "EOlF13iRJ",
+      "targetHandle": null,
+      "id": "bDDT-DoTu"
+    },
+    {
+      "source": "EOlF13iRJ",
+      "sourceHandle": "1",
+      "target": "HBDhffs5t",
+      "targetHandle": null,
+      "id": "_HKQoGrc5"
+    },
+    {
+      "source": "EOlF13iRJ",
+      "sourceHandle": "2",
+      "target": "dq0_S6qp4",
+      "targetHandle": null,
+      "id": "MCuCly2nT"
+    },
+    {
+      "source": "EOlF13iRJ",
+      "sourceHandle": "3",
+      "target": "x_7ZCbMfd",
+      "targetHandle": null,
+      "id": "lhXXuCeXZ"
+    },
+    {
+      "source": "x_7ZCbMfd",
+      "sourceHandle": "1",
+      "target": "HBDhffs5t",
+      "targetHandle": null,
+      "id": "_tssppFMY"
+    },
+    {
+      "source": "jTHyBlpKS",
+      "sourceHandle": "1",
+      "target": "sss-prepare",
+      "targetHandle": null,
+      "id": "uAlXPZ99o"
+    },
+    {
+      "source": "sss-guard",
+      "sourceHandle": "1",
+      "target": "RhBTCouNS",
+      "targetHandle": null,
+      "id": "sss-sss-guard-1-RhBTCouNS"
+    },
+    {
+      "source": "sss-prepare",
+      "sourceHandle": "1",
+      "target": "fh__tMH-w",
+      "targetHandle": null,
+      "id": "sss-sss-prepare-1-fh__tMH-w"
+    },
+    {
+      "source": "jVt98XJTx",
+      "sourceHandle": "1",
+      "target": "sss-publish",
+      "targetHandle": null,
+      "id": "sss-jVt98XJTx-1-sss-publish"
+    },
+    {
+      "source": "QpX0BEuwg",
+      "sourceHandle": "1",
+      "target": "sss-publish",
+      "targetHandle": null,
+      "id": "sss-QpX0BEuwg-1-sss-publish"
+    },
+    {
+      "source": "sss-cancel-ta_T-vPh8",
+      "sourceHandle": "1",
+      "target": "ta_T-vPh8",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-ta_T-vPh8-1-ta_T-vPh8"
+    },
+    {
+      "source": "sss-cancel-ta_T-vPh8",
+      "sourceHandle": "err1",
+      "target": "ta_T-vPh8",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-ta_T-vPh8-err1-ta_T-vPh8"
+    },
+    {
+      "source": "sss-cancel-Et9PUfthp",
+      "sourceHandle": "1",
+      "target": "Et9PUfthp",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-Et9PUfthp-1-Et9PUfthp"
+    },
+    {
+      "source": "sss-cancel-Et9PUfthp",
+      "sourceHandle": "err1",
+      "target": "Et9PUfthp",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-Et9PUfthp-err1-Et9PUfthp"
+    },
+    {
+      "source": "sss-cancel-bLA5Aa4BF",
+      "sourceHandle": "1",
+      "target": "bLA5Aa4BF",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-bLA5Aa4BF-1-bLA5Aa4BF"
+    },
+    {
+      "source": "sss-cancel-bLA5Aa4BF",
+      "sourceHandle": "err1",
+      "target": "bLA5Aa4BF",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-bLA5Aa4BF-err1-bLA5Aa4BF"
+    },
+    {
+      "source": "sss-cancel-MRiJo2yWg",
+      "sourceHandle": "1",
+      "target": "MRiJo2yWg",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-MRiJo2yWg-1-MRiJo2yWg"
+    },
+    {
+      "source": "sss-cancel-MRiJo2yWg",
+      "sourceHandle": "err1",
+      "target": "MRiJo2yWg",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-MRiJo2yWg-err1-MRiJo2yWg"
+    },
+    {
+      "source": "sss-cancel-2w1wTS9EN",
+      "sourceHandle": "1",
+      "target": "2w1wTS9EN",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-2w1wTS9EN-1-2w1wTS9EN"
+    },
+    {
+      "source": "sss-cancel-2w1wTS9EN",
+      "sourceHandle": "err1",
+      "target": "2w1wTS9EN",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-2w1wTS9EN-err1-2w1wTS9EN"
+    },
+    {
+      "source": "sss-cancel-3lerckWKI",
+      "sourceHandle": "1",
+      "target": "3lerckWKI",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-3lerckWKI-1-3lerckWKI"
+    },
+    {
+      "source": "sss-cancel-3lerckWKI",
+      "sourceHandle": "err1",
+      "target": "3lerckWKI",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-3lerckWKI-err1-3lerckWKI"
+    },
+    {
+      "source": "sss-cancel-4oHG4jySH",
+      "sourceHandle": "1",
+      "target": "4oHG4jySH",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-4oHG4jySH-1-4oHG4jySH"
+    },
+    {
+      "source": "sss-cancel-4oHG4jySH",
+      "sourceHandle": "err1",
+      "target": "4oHG4jySH",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-4oHG4jySH-err1-4oHG4jySH"
+    },
+    {
+      "source": "sss-cancel-XtlQBCOsc",
+      "sourceHandle": "1",
+      "target": "XtlQBCOsc",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-XtlQBCOsc-1-XtlQBCOsc"
+    },
+    {
+      "source": "sss-cancel-XtlQBCOsc",
+      "sourceHandle": "err1",
+      "target": "XtlQBCOsc",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-XtlQBCOsc-err1-XtlQBCOsc"
+    },
+    {
+      "source": "sss-cancel-eGbCp72IB",
+      "sourceHandle": "1",
+      "target": "eGbCp72IB",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-eGbCp72IB-1-eGbCp72IB"
+    },
+    {
+      "source": "sss-cancel-eGbCp72IB",
+      "sourceHandle": "err1",
+      "target": "eGbCp72IB",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-eGbCp72IB-err1-eGbCp72IB"
+    },
+    {
+      "source": "sss-cancel-cYVHK0sf_",
+      "sourceHandle": "1",
+      "target": "cYVHK0sf_",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-cYVHK0sf_-1-cYVHK0sf_"
+    },
+    {
+      "source": "sss-cancel-cYVHK0sf_",
+      "sourceHandle": "err1",
+      "target": "cYVHK0sf_",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-cYVHK0sf_-err1-cYVHK0sf_"
+    },
+    {
+      "source": "sss-cancel-KjOdH5ucV",
+      "sourceHandle": "1",
+      "target": "KjOdH5ucV",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-KjOdH5ucV-1-KjOdH5ucV"
+    },
+    {
+      "source": "sss-cancel-KjOdH5ucV",
+      "sourceHandle": "err1",
+      "target": "KjOdH5ucV",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-KjOdH5ucV-err1-KjOdH5ucV"
+    },
+    {
+      "source": "sss-cancel-iBvdXV63X",
+      "sourceHandle": "1",
+      "target": "iBvdXV63X",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-iBvdXV63X-1-iBvdXV63X"
+    },
+    {
+      "source": "sss-cancel-iBvdXV63X",
+      "sourceHandle": "err1",
+      "target": "iBvdXV63X",
+      "targetHandle": null,
+      "id": "sss-sss-cancel-iBvdXV63X-err1-iBvdXV63X"
+    },
+    {
+      "source": "sss-prepare",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "sss-sss-prepare-err1-sss-cancel-4oHG4jySH"
+    },
+    {
+      "source": "sss-publish",
+      "sourceHandle": "err1",
+      "target": "sss-cancel-4oHG4jySH",
+      "targetHandle": null,
+      "id": "sss-sss-publish-err1-sss-cancel-4oHG4jySH"
+    }
+  ]
+}
