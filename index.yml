@@ -1,9 +1,9 @@
 - id: StashSystemSync
   name: Stash System Sync
-  version: 0.2.1
-  date: '2026-11-17 00:00:00'
-  path: https://github.com/MasterTroll650/StashSystemSync/releases/download/v0.2.1/StashSystemSync.zip
-  sha256: 395e7a3ee201dcc74a95de91963c9bdf2115d16eec295e83cd4f0a120ae9ac19
+  version: 0.4.1
+  date: '2026-12-04 00:00:00'
+  path: https://github.com/MasterTroll650/StashSystemSync/releases/download/v0.4.1/StashSystemSync.zip
+  sha256: 25e72c8d8259d8f54d7ba0e4eae8ef59b027d0e1216bfa28637de5c5499a4d68
   metadata:
     description: Coordinate file organization, Jellyfin exports, performer images,
       favorites and Whisparr through one durable workflow. Dry run is enabled by default.
